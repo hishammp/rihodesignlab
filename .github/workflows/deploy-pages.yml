@@ -12,20 +12,24 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: frontend
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 18
-      - run: npm install --legacy-peer-deps
-      - run: CI=false REACT_APP_BACKEND_URL="" npm run build
-      - run: cp build/index.html build/404.html
+      - name: Locate frontend and build
+        run: |
+          FE_DIR=$(dirname "$(find . -maxdepth 4 -name "package.json" -not -path "*/node_modules/*" | head -n 1)")
+          echo "Building from: $FE_DIR"
+          cd "$FE_DIR"
+          npm install --legacy-peer-deps
+          CI=false REACT_APP_BACKEND_URL="" npm run build
+          cp build/index.html build/404.html
+          rm -rf "$GITHUB_WORKSPACE/_site_build"
+          mv build "$GITHUB_WORKSPACE/_site_build"
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: frontend/build
+          path: _site_build
 
   deploy:
     needs: build
