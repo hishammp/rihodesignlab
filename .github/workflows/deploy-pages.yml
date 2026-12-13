@@ -22,8 +22,9 @@ jobs:
           FE_DIR=$(dirname "$(find . -maxdepth 4 -name "package.json" -not -path "*/node_modules/*" | head -n 1)")
           echo "Building from: $FE_DIR"
           cd "$FE_DIR"
-          npm install --legacy-peer-deps
-          CI=false REACT_APP_BACKEND_URL="" npm run build
+          yarn --version || npm install -g yarn
+          yarn install
+          CI=false REACT_APP_BACKEND_URL="" yarn build
           cp build/index.html build/404.html
           rm -rf "$GITHUB_WORKSPACE/_site_build"
           mv build "$GITHUB_WORKSPACE/_site_build"
