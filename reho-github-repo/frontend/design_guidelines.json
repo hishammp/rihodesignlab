@@ -1,0 +1,98 @@
+{
+  "project_title": "Riho Design Lab — Architectural Services App & Admin Dashboard",
+  "location": "Calicut, Kerala, India",
+  "theme": {
+    "mode": "hybrid_light_earthy",
+    "primary_brand": "#0F382C",
+    "primary_hover": "#0A281F",
+    "background_main": "#F8F6F0",
+    "background_card": "#FFFFFF",
+    "background_accent": "#EFECE4",
+    "text_primary": "#1A2421",
+    "text_muted": "#5C6B64",
+    "border_subtle": "#E0DAD0",
+    "olive_pill_cta": "#3D532B",
+    "status_hot": {
+      "bg": "#FEE2E2",
+      "text": "#991B1B",
+      "badge": "#DC2626",
+      "label": "Red Hot"
+    },
+    "status_warm": {
+      "bg": "#FFEDD5",
+      "text": "#9A3412",
+      "badge": "#EA580C",
+      "label": "Orange Warm"
+    },
+    "status_cold": {
+      "bg": "#F1F5F9",
+      "text": "#334155",
+      "badge": "#64748B",
+      "label": "Blue-Gray Cold"
+    }
+  },
+  "assets": {
+    "logo_url": "https://customer-assets-cm19k8pv.emergentagent.net/job_d2927fff-15f1-456d-8687-1ba9dd04f922/artifacts/f3cccbbd8009ed52_8062f4ab-c862-4189-9f7d-02bb36fab377.png",
+    "theme_board_url": "https://customer-assets-cm19k8pv.emergentagent.net/job_d2927fff-15f1-456d-8687-1ba9dd04f922/artifacts/06ed556b5af50344_f918fcac-3452-4e07-9d7b-95f09a309bce.png",
+    "hero_architecture_image": "https://images.unsplash.com/photo-1756272219589-20843abee772?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMG1vZGVybiUyMHZpbGxhJTIwYXJjaGl0ZWN0dXJlJTIwa2VyYWxhfGVufDB8fHx8MTc5MzYyODg5MHww&ixlib=rb-4.1.0&q=85",
+    "residence_image": "https://images.unsplash.com/photo-1565255822848-80db21938837?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHx0cm9waWNhbCUyMG1vZGVybiUyMHZpbGxhJTIwYXJjaGl0ZWN0dXJlJTIwa2VyYWxhfGVufDB8fHx8MTc5MzYyODg5MHww&ixlib=rb-4.1.0&q=85",
+    "commercial_image": "https://images.unsplash.com/photo-1758448093806-88b2089068ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxjb21tZXJjaWFsJTIwaW50ZXJpb3IlMjBkZXNpZ24lMjBhcmNoaXRlY3R1cmUlMjBtb2Rlcm4lMjBsdXh1cnl8ZW58MHx8fHwxNzg0MjA4NDQzfDA&ixlib=rb-4.1.0&q=85",
+    "interior_image": "https://images.unsplash.com/photo-1742367539759-6e4fc2e39209?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHszfHxjb21tZXJjaWFsJTIwaW50ZXJpb3IlMjBkZXNpZ24lMjBhcmNoaXRlY3R1cmUlMjBtb2Rlcm4lMjBsdXh1cnl8ZW58MHx8fHwxNzg0MjA4NDQzfDA&ixlib=rb-4.1.0&q=85"
+  },
+  "typography": {
+    "font_headline": "Cormorant Garamond, Playfair Display, serif",
+    "font_body": "Manrope, Outfit, sans-serif",
+    "font_mono": "JetBrains Mono, monospace",
+    "headline_hero": "text-4xl sm:text-5xl lg:text-6xl font-serif tracking-tight text-[#0F382C]",
+    "section_title": "text-2xl sm:text-3xl lg:text-4xl font-serif text-[#0F382C]",
+    "uppercase_label": "text-xs font-mono tracking-[0.25em] uppercase text-[#3D532B]"
+  },
+  "layout_and_components": {
+    "header": {
+      "style": "sticky top-0 z-40 backdrop-blur-md bg-[#F8F6F0]/90 border-b border-[#E0DAD0]",
+      "elements": ["Logo image with tagline", "Navigation Links (Services, Categories, Sustainability, Ashan AI, Admin)", "Olive Green Consultation Pill CTA"]
+    },
+    "hero_section": {
+      "headline": "Beyond buildings.",
+      "subheadline": "Architectural Consulting, Interior Design & IGBC/GRIHA Sustainability in Calicut, Kerala.",
+      "layout": "Asymmetric split hero with Kerala tropical modern villa backdrop overlay, primary CTAs ('Start Project Consultation', 'Chat with Ashan AI')"
+    },
+    "services_grid": {
+      "items": [
+        {"title": "Planning & Designing", "desc": "Contextual, climate-responsive architectural planning tailormade for Kerala terrain."},
+        {"title": "Construction Documentation", "desc": "Comprehensive structural, electrical, and plumbing blueprints for seamless execution."},
+        {"title": "Working Details", "desc": "Precision joinery, millwork, and custom architectural fabrication specs."},
+        {"title": "Statutory Approvals", "desc": "KBR/PBR municipal sanction drawings and statutory compliance management in Kerala."},
+        {"title": "Construction Management", "desc": "On-site quality supervision, vendor alignment, and timeline tracking."},
+        {"title": "Green Building Certification", "desc": "IGBC & GRIHA sustainable building auditing, thermal envelope optimization, solar integration."}
+      ]
+    },
+    "ashan_ai_chatbot": {
+      "name": "Ashan",
+      "role": "Lead Architect & Client Onboarding Assistant at Riho Design Lab",
+      "vibe": "Warm, knowledgeable, professional Indian architectural consultant",
+      "collected_fields": ["client_name", "phone", "site_location", "category", "construction_type", "services", "notes"],
+      "output_fields": ["ai_summary", "priority_label (Red Hot / Orange Warm / Blue-Gray Cold)"],
+      "ui_mode": "Floating bottom-right trigger badge + Slide-over or floating dialog modal"
+    },
+    "admin_dashboard": {
+      "sections": [
+        "Password Auth Protected View / Toggle",
+        "Stats Bar: Total Leads, Hot Leads This Week, Pending Reviews, Green Building Enquiries",
+        "Daily Owner Morning Checklist: Site visits, sanction follow-ups, client callbacks, drawing approvals",
+        "AI Daily Snapshot & Copy Summary Box for instant WhatsApp / email dispatch",
+        "Interactive Filterable Leads Table (Name, Phone, Location, Category, Scope, Date, Priority Label Badge, Quick Actions)",
+        "Lead Details Sheet featuring AI Brief, full contact notes, and One-Click Copyable WhatsApp Follow-up Message"
+      ]
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use JavaScript (.js) files in /src as specified in the environment.",
+    "Ensure all interactive elements have explicit data-testid attributes (e.g. data-testid='ashan-chat-open-btn', data-testid='admin-login-btn', data-testid='lead-status-badge').",
+    "Do NOT use transparent dropdown or menu backgrounds. Always use solid or glassmorphism backgrounds with borders.",
+    "Incorporate the logo URL and theme board reference styling provided in problem statement.",
+    "Implement Ashan AI lead collector with conversational step-by-step or rich form option, saving structured data to FastAPI backend / local memory store.",
+    "Ensure admin password login flow is crisp, intuitive, and pre-populated or easily bypassed for demo testing (e.g., passkey 'riho2026').",
+    "Include instant WhatsApp copy button in admin lead detail view with formatted client context."
+  ]
+}

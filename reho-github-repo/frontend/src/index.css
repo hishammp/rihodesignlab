@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Serif:opsz,wght@8..144,300;8..144,400&family=Roboto+Mono:wght@400;500&family=Noto+Sans+Malayalam:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Roboto', 'Noto Sans Malayalam', sans-serif;
+    background: #F8F6F0;
+    color: #1A2421;
+    -webkit-font-smoothing: antialiased;
+}
+input, textarea, select, button { font-family: inherit; }
+.font-serif-d { font-family: 'Roboto Serif', 'Noto Sans Malayalam', serif; font-weight: 300; letter-spacing: -0.015em; }
+.font-mono-d { font-family: 'Roboto Mono', monospace; }
+.label-caps { font-family: 'Roboto Mono', monospace; font-weight: 500; font-size: 0.68rem; letter-spacing: 0.24em; text-transform: uppercase; color: #3D532B; }
+.pb-safe { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+::selection { background: #0F382C; color: #F8F6F0; }
+
+.grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .06;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@keyframes riseIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.rise { animation: riseIn .8s cubic-bezier(.2,.7,.2,1) both; }
+.d1 { animation-delay: .1s } .d2 { animation-delay: .25s } .d3 { animation-delay: .4s } .d4 { animation-delay: .55s }
+@keyframes blink { 0%,80%,100% { opacity: .2 } 40% { opacity: 1 } }
+.dot { animation: blink 1.2s infinite both; }
+
+@layer base {
+    :root {
+        --background: 45 33% 96%;
+        --foreground: 160 16% 12%;
+        --card: 0 0% 100%;
+        --card-foreground: 160 16% 12%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 160 16% 12%;
+        --primary: 162 58% 14%;
+        --primary-foreground: 45 33% 96%;
+        --secondary: 42 22% 92%;
+        --secondary-foreground: 162 58% 14%;
+        --muted: 42 22% 92%;
+        --muted-foreground: 152 8% 39%;
+        --accent: 42 22% 92%;
+        --accent-foreground: 162 58% 14%;
+        --destructive: 0 72% 51%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 38 20% 85%;
+        --input: 38 20% 85%;
+        --ring: 162 58% 14%;
+        --radius: 0.375rem;
+    }
+}
+@layer base {
+    * { @apply border-border; }
+    body { @apply bg-background text-foreground; }
+}
+@layer base {
+    [data-debug-wrapper="true"] { display: contents !important; }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Riho Design Lab FastAPI Backend
+After=network.target mongod.service
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/riho
+EnvironmentFile=/var/www/riho/backend/.env
+ExecStart=/var/www/riho/backend/venv/bin/uvicorn backend.server:app --host 127.0.0.1 --port 8000 --workers 2
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
